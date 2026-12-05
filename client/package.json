@@ -128,7 +128,7 @@
     "marked": "^17.0.1",
     "memorystore": "^1.6.7",
     "mermaid": "^11.14.0",
-    "react-router-dom": "^6.23.1",
+    "react-router-dom": "^7.18.7",
     "react-map-gl": "^7.1.7",
     "mapbox-gl": "^3.4.0",
     "react-force-graph-2d": "^1.25.3",
