@@ -114,7 +114,7 @@
     "framer-motion": "^11.13.1",
     "fuzzysort": "^3.1.0",
     "get-port": "^7.2.0",
-    "glob": "^10.5.0",
+    "glob": "^14.0.6",
     "googleapis": "^170.0.0",
     "helmet": "^8.1.0",
     "input-otp": "^1.4.2",
