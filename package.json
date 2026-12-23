@@ -187,7 +187,7 @@
     "glob": "^10.5.0",
     "googleapis": "^170.0.0",
     "h3-js": "^4.5.0",
-    "handlebars": "^4.7.9",
+    "handlebars": "^4.7.10",
     "helmet": "^8.1.0",
     "ioredis": "^5.8.2",
     "js-yaml": "^3.14.1",
